@@ -17,15 +17,22 @@ Greetings, and thanks for visiting. I'm a full-time engineer and hobbyist develo
 {: .right-content}
 
 **Jay Priere (Youmei)** ([Reference Gallery](/gallery/priere-youmei-reference))  
-This version represents me in VR occasionally. He is a Kemono style fox; I really like that genre of anthro artwork.
+This version is a Kemono style fox; I really like that genre of anthro artwork.
 {: .right-content}
 
 ![Jay Priere (Novabeast)](/assets/priere_nova_tongue_685x1795.png)
 {: .left-content}
 
 **Jay Priere (Novabeast)** ([Reference Gallery](/gallery/priere-novabeast-reference))  
-This version represents me very frequently in VR. He is a [Novabeast](https://kittomatic.gumroad.com/l/Novabeast), a dragon-like creature!
+This version is a [Novabeast](https://jinxxy.com/Kittomatic/novabeast), a dragon-like species.
 {: .left-content}
+
+![Jay Priere (Feyrin)](/assets/feyrinjay_stand_700x2000.png)
+{: .right-content}
+
+**Jay Priere (Feyrin)** ([Reference Gallery](/gallery/jay-feyrin-reference))  
+This version is a [Feyrin](https://jinxxy.com/CallistaKirin/feyrin), another dragon species. This is my current most-used VR avatar.
+{: .right-content}
 
 <div class="clearhack"></div>
 
@@ -78,4 +85,4 @@ A bookish bat girl who loves sweaters.
   This is where I publish my MTG decklists.
 * [FFXIV Character Profile](https://na.finalfantasyxiv.com/lodestone/character/10232780/)  
   [FFLogs Profile](https://www.fflogs.com/character/na/cactuar/priere%20d'enpa)  
-  One of my hobbies is playing MMORPGs, and I've been an active FFXIV player for quite a few years. I'm linking my character information here because I'm always willing to say hello to a fellow player.
+  Although I'm no longer very active on FFXIV, I was a raid leader for 10 years. I'm linking my character information here because I'm always willing to say hello to a fellow player.
